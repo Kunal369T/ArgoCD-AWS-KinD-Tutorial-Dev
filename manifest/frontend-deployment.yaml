@@ -30,8 +30,8 @@ spec:
         imagePullPolicy: Always
         env:
           - name: REACT_APP_APIHOSTPORT
-            value: 98.130.84.148  #add your API_Load_Balancer DNS manually here if app does not run
+            value: 13.207.151.137     #add your API_Load_Balancer DNS manually here if app does not run
           - name: REACT_APP_API_URL
-            value: 98.130.84.148
-        ports:
+            value: 13.207.151.137       
+    ports:
         - containerPort: 8081
